@@ -2,7 +2,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\CubeDMIMod.cpp",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -10,7 +10,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\CubeDMIMod.h",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -18,7 +18,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_Project.Build.cs",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -26,7 +26,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_Project.cpp",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -34,7 +34,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_Project.h",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -42,7 +42,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectCharacter.cpp",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -50,7 +50,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectCharacter.h",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -58,7 +58,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectGameMode.cpp",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -66,7 +66,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectGameMode.h",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -74,7 +74,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectPickUpComponent.cpp",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -82,7 +82,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectPickUpComponent.h",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -90,7 +90,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectProjectile.cpp",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -98,7 +98,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectProjectile.h",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -106,7 +106,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectWeaponComponent.cpp",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -114,7 +114,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\GAM415_ProjectWeaponComponent.h",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -122,7 +122,7 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\PerlinProcTerrain.cpp",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
@@ -130,7 +130,23 @@
 	{
 		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\PerlinProcTerrain.h",
 		"arguments": [
-			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.38.33130\\bin\\Hostx64\\x64\\cl.exe",
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\Portal.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\Source\\GAM415_Project\\Portal.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe",
 			"@C:\\Users\\irnin\\Documents\\Unreal Projects\\GAM415_Project\\.vscode\\compileCommands_Default\\GAM415_Project.1.rsp"
 		],
 		"directory": "C:\\Program Files\\Epic\\UE_5.5\\Engine\\Source"
