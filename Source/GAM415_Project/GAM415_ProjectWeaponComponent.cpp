@@ -21,7 +21,7 @@ UGAM415_ProjectWeaponComponent::UGAM415_ProjectWeaponComponent()
 }
 
 
-void UGAM415_ProjectWeaponComponent::Fire()
+/*void UGAM415_ProjectWeaponComponent::Fire()
 {
 	if (Character == nullptr || Character->GetController() == nullptr)
 	{
@@ -63,7 +63,7 @@ void UGAM415_ProjectWeaponComponent::Fire()
 		{
 			AnimInstance->Montage_Play(FireAnimation, 1.f);
 		}
-	}
+	}*/
 }
 
 bool UGAM415_ProjectWeaponComponent::AttachWeapon(AGAM415_ProjectCharacter* TargetCharacter)
